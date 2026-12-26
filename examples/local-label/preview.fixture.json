@@ -1,0 +1,6 @@
+{
+  "inputs": {
+    "image": [{ "assetId": "fixture-image", "label": "product.png" }]
+  },
+  "parameters": {}
+}

@@ -1,0 +1,41 @@
+{
+  "name": "@ideaboard/sdk",
+  "version": "0.1.0",
+  "description": "Public SDK for IdeaBoard Canvas plugins",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "exports": {
+    ".": "./dist/index.js",
+    "./package": "./dist/package.js",
+    "./sandbox": "./dist/sandbox.js"
+  },
+  "bin": {
+    "ideaboard-plugin": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "quickjs-emscripten": "0.32.0",
+    "semver": "7.8.6",
+    "valibot": "1.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/semver": "^7.7.0",
+    "typescript": "^6.0.0"
+  }
+}

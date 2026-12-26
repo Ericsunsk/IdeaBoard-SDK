@@ -1,0 +1,21 @@
+{
+  "publisher": "example",
+  "id": "example/local-label",
+  "version": "1.0.0",
+  "title": "Local Label",
+  "compatibility": {
+    "sdk": "^0.1.0",
+    "host": ">=0.0.1",
+    "pluginApi": "^1.0.0"
+  },
+  "capabilities": [],
+  "ports": [
+    { "id": "image", "direction": "input", "type": "media", "min": 1, "max": 1 },
+    { "id": "label", "direction": "output", "type": "text", "min": 1, "max": 1 }
+  ],
+  "parameters": [
+    { "id": "prefix", "type": "text", "title": "Prefix", "default": "Image" }
+  ],
+  "stateVersion": 1,
+  "entry": "src/node.ts"
+}

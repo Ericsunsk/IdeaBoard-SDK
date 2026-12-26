@@ -1,0 +1,16 @@
+{
+  "name": "ideaboard-local-label-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pack": "ideaboard-plugin pack plugin.json local-label.plugin.json",
+    "preview": "ideaboard-plugin preview local-label.plugin.json preview.fixture.json 0.0.1",
+    "test": "tsc --noEmit && node --test"
+  },
+  "dependencies": {
+    "@ideaboard/sdk": "0.1.0"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}
